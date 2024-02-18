@@ -12,21 +12,21 @@
 ## Using AUTO_INCREMENT in MySQL
 1. Define a Table: First, create a table with a column that we want to auto-increment. Typically, this would be a primary key column.
 
-
+```
 CREATE TABLE example_table (
     id INT PRIMARY KEY,
     name VARCHAR(50)
 );
 
-
+```
 2. AUTO_INCREMENT Attribute: By adding the AUTO_INCREMENT attribute to a column, MySQL automatically generates a unique value for each new row inserted into the table. It increments the value based on the highest existing value in the column.
 
-
+```
 CREATE TABLE example_table (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(50)
 );
-
+```
 3. The simplest way for creating a sequence in mySql is by defining the column as AUTO_INCREMENT during table creation, which should be a primary key column.
 4. We can create only one AUTO_INCREMENT column in each table, and the data type of this column is an integer.
 5. The AUTO_INCREMENT column should also have either PRIMARY or UNIQUE KEY indexing. 
